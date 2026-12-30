@@ -15,5 +15,7 @@ The entry is the latest `the_build` text returned by the run, word for
 word, stamp included, up to 1000 characters. `main.py` writes it to
 `$MAKEFUN_OUTPUT_DIR/entry.txt`.
 
-Status: Day 1 pending external confirmation; the record is updated as
-each stamped day completes. A made-up text does not stand in for the run.
+Status: Day 1 done (stamp RAISIN, 87 of 100 for the part made for
+another company). Day 2 opens 2026-12-31 01:08 CST. The record is
+updated as each stamped day completes; a made-up text does not stand
+in for the run.

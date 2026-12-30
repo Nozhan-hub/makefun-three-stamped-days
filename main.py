@@ -2,8 +2,8 @@
 
 Writes the latest the_build text returned by the external run, word for
 word, to $MAKEFUN_OUTPUT_DIR/entry.txt (capped at 1000 characters).
-Until the three stamped days are complete, record.txt holds the current
-verified state and is emitted instead, so the entry is never blank.
+Day 1 is stamped (RAISIN); the_build.txt holds that latest verified
+text. record.txt remains only as a fallback so the entry is never blank.
 """
 
 import os

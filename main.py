@@ -2,9 +2,10 @@
 
 Writes the latest the_build text returned by the external run, word for
 word, to $MAKEFUN_OUTPUT_DIR/entry.txt (capped at 1000 characters).
-Day 1 is stamped RAISIN and Day 2 NEEDLE; the_build.txt holds that
-latest verified text (977 characters). record.txt remains only as a
-fallback so the entry is never blank.
+The three days are stamped RAISIN, NEEDLE and EMBER; the_build.txt
+holds the final verified text (exactly 1000 characters, product on
+sale). record.txt remains only as a fallback so the entry is never
+blank.
 """
 
 import os
